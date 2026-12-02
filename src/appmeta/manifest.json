@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.strongbx",
+  "name": "Strongbox",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "A heist by feel: turn the dial slowly, crack ten safes before the guard hears you.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 160
+}

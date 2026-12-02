@@ -1,0 +1,18 @@
+{
+  "tick": 30,
+  "feel1": 44,
+  "feel2": 50,
+  "feel3": 54,
+  "gate": 140,
+  "spin": 20,
+  "coast": 30,
+  "pick": 40,
+  "set": 330,
+  "wrong": 380,
+  "clue": 420,
+  "star": 260,
+  "open": 1500,
+  "alarm": 1000,
+  "edge": 70,
+  "steps": 1000
+}

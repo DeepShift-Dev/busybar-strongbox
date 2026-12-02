@@ -1,0 +1,39 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "relaxed": {
+      "type": "boolean",
+      "label": "Relaxed game",
+      "description": "No clock, no noise meter and no guard, for younger players. Stars are earned as usual. A change counts at once, on a safe already open too: switched off there, the clock starts full.",
+      "default": false
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "default": true
+    },
+    "ticks": {
+      "type": "boolean",
+      "label": "Dial ticks",
+      "description": "A tick for every click of the dial. It changes as a number comes near.",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}
